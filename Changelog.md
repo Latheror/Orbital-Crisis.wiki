@@ -1,0 +1,1 @@
+## This page lists all the features add to new versions of the game.
