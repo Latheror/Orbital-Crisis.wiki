@@ -3,6 +3,7 @@
 
 ## Production buildings
 Production buildings are used to gather resources.
+
 [Production Buildings](Production_Buildings)
 
 ## Turrets
