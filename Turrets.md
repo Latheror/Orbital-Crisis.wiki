@@ -1,6 +1,6 @@
 # Turrets
 
-## Bullet Turret
+## Shooting Turret
 A basic defense turret wich shoots projectiles to destroy incoming asteroids.
 
 ## Freezing Turret
