@@ -1,2 +1,2 @@
 ## Debris Collector
-Allows you to collect asteroids' debris and get new resources.
+Allows you to collect asteroidal debris and get new resources.
