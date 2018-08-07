@@ -13,4 +13,4 @@ Turrets can be built to defend your planet from nearby asteroids or ennemies.
 # Orbital Buildings
 
 ## Shock Satellite Building
-Unleashes a shock wave every X seconds that destroys every asteroids and ennemies around it.
+Unleashes a shock wave every X seconds that ~~destroys~~ damages every asteroids and ennemies around it.
