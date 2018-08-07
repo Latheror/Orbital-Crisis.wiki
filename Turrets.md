@@ -1,5 +1,8 @@
 # Turrets
 
+## Bullet Turret
+A basic defense turret wich shoots projectiles to destroy incoming asteroids.
+
 ## Freezing Turret
 Freezes the incoming asteroids and slows them down.
 
