@@ -1,4 +1,4 @@
-# Buildings
+# Ground Buildings
 
 
 ## Production buildings
@@ -10,3 +10,5 @@ Production buildings are used to gather resources.
 Turrets can be built to defend your planet from nearby asteroids or ennemies.
 
 [Turrets](Turrets)
+
+# Orbital Buildings
