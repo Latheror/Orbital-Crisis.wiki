@@ -1,4 +1,4 @@
-### Spaceships are mobile units used to track and destroy ennemies.
+### Spaceships are mobile units used to seek out and destroy ennemies.
 
 
 ## Modes
