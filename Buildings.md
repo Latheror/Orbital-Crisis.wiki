@@ -1,16 +1,36 @@
 # Ground Buildings
 
-## Production buildings
+## _Production buildings_
 Production buildings are used to gather resources.
 
-[Production Buildings](Production_Buildings)
+* ### Power plant
+A structure providing energy to your turrets.
 
-## Turrets
+* ### Mine
+A building extracting resources from your planet's ground.
+
+## _Turrets_
 Turrets can be built to defend your planet from nearby asteroids or ennemies.
 
-[Turrets](Turrets)
+* ### Laser Turret
+A turret equiped with a laser canon, able to melt asteroids and cut through ennemy spaceships hull.
+
+* ### Missile Turret
+A turret launching missiles, able to track targeted ennemies until explosion.
+
+* ### Freezing Turret
+A turret able to freeze asteroids and slow them down, giving your other turrets more time to destroy them.
+
+* ### Healing Turret
+A turret able to restore allied spaceship health.
 
 # Orbital Buildings
 
-## Shock Satellite Building
-Unleashes a shock wave every X seconds that damages every asteroids and ennemies around it.
+* ### Solar Station
+A station equiped with solar panels, providing a source of energy to your infrastructures.
+
+* ### Shock Satellite
+Unleashes shock waves damaging every asteroids and ennemies around it.
+
+* ### Recycling Station
+A station containing multiple recycling shuttles, able to recycle nearby asteroid debris and ennemy wrecks into usable resources.
